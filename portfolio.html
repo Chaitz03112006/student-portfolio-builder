@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()">🌓</button>
+
+<div class="cover">
+  <img id="coverImage">
+</div>
+
+<div class="profile">
+  <img id="profileImage" class="profile-img">
+
+  <h1 id="name"></h1>
+  <p id="email"></p>
+  <p id="mobile"></p>
+  <p id="locationSkills"></p>
+</div>
+
+<div class="section">
+  <h2>About</h2>
+  <p id="about"></p>
+</div>
+
+<div class="actions" id="actions">
+  <button onclick="editPortfolio()">Edit</button>
+  <button onclick="downloadPortfolio()">Download</button>
+</div>
+
+<script src="portfolio.js"></script>
+</body>
+</html>

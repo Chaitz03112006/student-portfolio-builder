@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portfolio Login</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-card">
+
+      <h1>Student Portfolio</h1>
+
+      <p class="quote">
+        “Showcase your skills, projects, and achievements — let your portfolio speak for you 🎓✨”
+      </p>
+
+      <form>
+        <div class="field">
+          <label>Email ID</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+        </div>
+
+        <!-- IMPORTANT: type="button" so logic works -->
+        <button type="button" onclick="login()">Login</button>
+      </form>
+
+      <div class="footer-text">
+        <span>Don’t have an account?</span>
+        <a href="signup.html">Create New Account</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

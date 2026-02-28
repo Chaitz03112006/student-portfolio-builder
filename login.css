@@ -1,0 +1,99 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-container{
+  width:100%;
+  padding:20px;
+  display:flex;
+  justify-content:center;
+}
+
+.login-card{
+  width:100%;
+  max-width:420px;
+  background:rgba(255,255,255,0.18);
+  backdrop-filter:blur(20px);
+  border-radius:25px;
+  padding:40px 35px;
+  color:#fff;
+  box-shadow:0 30px 60px rgba(0,0,0,0.35);
+}
+
+.login-card h1{
+  text-align:center;
+  margin-bottom:10px;
+  font-weight:600;
+}
+
+.quote{
+  text-align:center;
+  font-size:14px;
+  opacity:0.9;
+  margin-bottom:30px;
+}
+
+.field{
+  margin-bottom:18px;
+}
+
+.field label{
+  font-size:13px;
+  display:block;
+  margin-bottom:6px;
+  opacity:0.9;
+}
+
+.field input{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:14px;
+  outline:none;
+  font-size:14px;
+}
+
+button{
+  width:100%;
+  margin-top:10px;
+  padding:14px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(to right,#667eea,#764ba2);
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+}
+
+.footer-text{
+  margin-top:25px;
+  text-align:center;
+  font-size:14px;
+}
+
+.footer-text a{
+  color:#fff;
+  font-weight:600;
+  text-decoration:none;
+  margin-left:4px;
+}
+
+.footer-text a:hover{
+  text-decoration:underline;
+}
